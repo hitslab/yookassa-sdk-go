@@ -24,6 +24,9 @@ type Refund struct {
 	// Status of receipt delivery. Possible values: pending, succeeded, and canceled.
 	ReceiptRegistration Status `json:"receipt_registration,omitempty"`
 
+	// Refund receipt data.
+	Receipt *yoocommon.Receipt `json:"receipt,omitempty"`
+
 	// Time to refund creation, based on UTC and specified in the ISO 8601 format,
 	// for example, 2017-11-03T11:52:31.827Z
 	CreatedAt *time.Time `json:"created_at,omitempty"`
